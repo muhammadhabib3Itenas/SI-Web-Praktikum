@@ -1,0 +1,101 @@
+/* style.css */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f0f2f5; 
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.bg-gray-900 {
+  background: 
+    linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.8)), 
+    url("https://images.unsplash.com/photo-1498049794561-7780e7231661?q=80&w=2000&auto=format&fit=crop"); /* Gambar diganti ke meja kerja tech */
+  background-size: cover;
+  background-position: center;
+  border-bottom: 4px solid #3b82f6; 
+}
+
+.card {
+  border: none;
+  border-radius: 20px; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+  overflow: hidden; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Efek melayang saat hover */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Katalog Produk */
+.card-body h5.card-title {
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+  height: 2.8rem; /* Menjaga tinggi title agar card tetap sejajar */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-img-top {
+  height: 220px; /* Tinggi tetap agar rapi */
+  width: 100%;
+  object-fit: cover;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #2563eb, #1d4ed8); /* Gradasi biru */
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #1d4ed8, #1e40af);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
+}
+
+.rate .card {
+  background: #ffffff;
+  border-left: 5px solid #3b82f6; /* Aksen garis di samping */
+}
+
+.rate .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.rate .card-title {
+  color: #64748b;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.rate h5 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 5px;
+}
+
+footer {
+  border-top: 1px solid #1e293b;
+}
